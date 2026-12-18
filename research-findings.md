@@ -1,6 +1,6 @@
 # یافته‌های پژوهش: آینده مشاغل، مهارت‌ها و نقشه راه پنج‌ساله مهندسان کامپیوتر در عصر هوش مصنوعی
 
-**تهیه‌کننده:** مهیا کاویانی (Mahya Kavyani)  
+**تهیه‌کننده:** محیا کاویانی (Mahya Kavyani)  
 **عنوان پروژه:** AI-Proof Computer Scientist: A Five-Year Career Roadmap in the Age of Artificial Intelligence
 
 ---
